@@ -1,0 +1,26 @@
+.nav { display:flex; align-items:center; justify-content:space-between; padding:12px 16px; border-bottom:1px solid #202432; }
+.brand { font-weight:700; font-size:20px; }
+.nav-actions a, .nav-actions button { margin-left:12px; }
+
+.container { max-width:860px; margin: 0 auto; padding: 16px; }
+.feed .end { text-align:center; padding:24px; color:var(--muted); }
+.composer { background:var(--card); border:1px solid #202432; border-radius:14px; padding:12px; margin-bottom:16px; }
+.composer textarea { min-height:80px; resize:vertical; }
+.composer-actions { display:flex; justify-content:space-between; align-items:center; margin-top:8px; }
+
+.profile-header { display:flex; gap:16px; background:var(--card); padding:16px; border-radius:14px; align-items:center; margin-bottom:16px; }
+.avatar, .avatar-lg { border-radius:999px; background:#222; }
+.avatar { width:48px; height:48px; }
+.avatar-lg { width:96px; height:96px; }
+
+.messages { display:flex; gap:16px; }
+.convos { width:280px; background:var(--card); border-radius:14px; padding:12px; }
+.convo { padding:10px; border-radius:10px; cursor:pointer; }
+.convo.active, .convo:hover { background:#1c2230; }
+.thread { flex:1; display:flex; flex-direction:column; background:var(--card); border-radius:14px; }
+.thread-head { padding:12px; border-bottom:1px solid #202432; }
+.thread-body { padding:12px; height:60vh; overflow:auto; }
+.bubble { background:#1a2030; margin-bottom:8px; padding:8px 10px; border-radius:10px; }
+.meta { font-size:12px; color:var(--muted); margin-bottom:6px; }
+.thread-input { border-top:1px solid #202432; display:flex; gap:8px; padding:10px; }
+.blank { padding:24px; color:var(--muted); }

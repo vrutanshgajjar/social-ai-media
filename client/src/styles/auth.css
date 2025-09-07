@@ -1,0 +1,4 @@
+.auth { display:grid; place-items:center; height:calc(100vh - 60px); }
+.auth-card { width:360px; background:var(--card); padding:18px; border-radius:14px; border:1px solid #202432; }
+.auth-card input, .auth-card textarea { margin-bottom:10px; }
+.error { background:#3a1117; color:#ffb3c0; padding:8px; border-radius:10px; margin-bottom:10px; }
